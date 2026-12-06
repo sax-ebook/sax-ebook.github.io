@@ -1,0 +1,21 @@
+{
+ "name": "즉흥연주 — 선율의 선택 (듣는 전자책)",
+ "short_name": "SAX 선율의 선택",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#155E63",
+ "icons": [
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
